@@ -1,0 +1,23 @@
+body {
+  background: #f0f6ff;
+  font-family: 'Poppins', sans-serif;
+}
+.hero-section {
+  background: linear-gradient(120deg, #dbeafe 0%, #60a5fa 100%);
+}
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  color: #1e3a8a;
+}
+.card {
+  border-radius: 1.5rem !important;
+  border: none !important;
+  box-shadow: 0 8px 24px 0 rgba(60, 130, 246, 0.10);
+}
+.navbar-brand {
+  font-weight: bold;
+  color: #2563eb;
+}
+a {
+  text-decoration: none !important;
+}

@@ -1,0 +1,91 @@
+/* TravelNavbar.module.css */
+
+/* Brand styles */
+:global(.navbar-brand).navbarBrandCustom,
+.navbarBrandCustom {
+  font-weight: bold;
+  color: #2563eb !important;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  transition: color 0.3s, text-shadow 0.3s;
+  text-shadow: 0 2px 8px #dbeafe80;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none !important;
+  border: none !important;
+}
+
+:global(.navbar-brand).navbarBrandCustom:hover,
+.navbarBrandCustom:hover {
+  color: #1e40af !important;
+  text-decoration: none;
+  text-shadow: 0 4px 16px #60a5fa80;
+}
+
+/* Nav link styles */
+:global(.nav-link).navLinkCustom,
+.navLinkCustom {
+  color: #2563eb !important;
+  font-weight: 500;
+  letter-spacing: 1px;
+  transition: color 0.3s, background-color 0.3s, box-shadow 0.3s;
+  position: relative;
+  padding: 0.45rem 1.2rem;
+  border-radius: 0.4rem;
+  margin: 0 0.4rem;
+  background: linear-gradient(90deg, #f0f6ff 60%, #dbeafe 100%);
+  background-clip: padding-box;
+  border: none !important;
+}
+
+:global(.nav-link).navLinkCustom:hover,
+:global(.nav-link).navLinkCustom:focus,
+.navLinkCustom:hover,
+.navLinkCustom:focus {
+  color: #1e40af !important;
+  background: linear-gradient(90deg, #dbeafe 60%, #f0f6ff 100%);
+  box-shadow: 0 2px 8px #dbeafe80;
+  text-decoration: none;
+}
+
+/* Register nav link styles */
+:global(.nav-link).registerNavLink,
+.registerNavLink {
+  background: linear-gradient(90deg, #2563eb 0%, #1e40af 100%) !important;
+  border: none !important;
+  color: white !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.5px !important;
+  padding: 0.5rem 1.5rem !important;
+  border-radius: 0.5rem !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3) !important;
+  text-decoration: none !important;
+  margin: 0 0.4rem !important;
+}
+
+:global(.nav-link).registerNavLink:hover,
+:global(.nav-link).registerNavLink:focus,
+.registerNavLink:hover,
+.registerNavLink:focus {
+  background: linear-gradient(90deg, #1e40af 0%, #1e3a8a 100%) !important;
+  color: white !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.4) !important;
+  text-decoration: none !important;
+}
+
+:global(.nav-link).registerNavLink:active,
+.registerNavLink:active {
+  transform: translateY(0) !important;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3) !important;
+}
+
+/* Logo image */
+.logoImg {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  display: block;
+}
